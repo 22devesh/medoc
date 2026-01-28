@@ -1,0 +1,19 @@
+{
+  "name": "opd-token-allocation-engine",
+  "version": "1.0.0",
+  "description": "OPD Token Allocation Engine (assignment) - Node/Express API service",
+  "main": "dist/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node src/server.js",
+    "simulate": "node src/simulate.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.13",
+    "express": "^4.19.2",
+    "uuid": "^9.0.1",
+    "zod": "^3.25.0"
+  }
+}
+
